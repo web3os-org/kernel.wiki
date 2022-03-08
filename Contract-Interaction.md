@@ -1,8 +1,8 @@
 # Contract Interaction
 
-## See `contract --help` for more information
+See `contract --help` for more information
 
-### More sample scripts: [https://github.com/web3os-org/sample-scripts](https://github.com/web3os-org/sample-scripts)
+More sample scripts: [https://github.com/web3os-org/sample-scripts](https://github.com/web3os-org/sample-scripts)
 
 ---
 
